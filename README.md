@@ -2,9 +2,7 @@
 
 Hello, and welcome to my little art project.
 
-I'm an ordinary programmer working a 9-to-5 job. Like many others in this profession, I find myself increasingly worried about my future in an age where artificial intelligence is advancing at an astonishing pace. I wonder whether I'll eventually become another programmer displaced by AI, whether the career 
-
-I've spent years building will still have a place in the world.
+I'm an ordinary programmer working a 9-to-5 job. Like many others in this profession, I find myself increasingly worried about my future in an age where artificial intelligence is advancing at an astonishing pace. I wonder whether I'll eventually become another programmer displaced by AI, whether the career I've spent years building will still have a place in the world.
 
 Life can be exhausting sometimes.
 
