@@ -98,3 +98,17 @@ But I would like to leave you with one question.
 
 *When the machine writes our first words for us, are they still ours?*
 
+
+## The human touch
+
+If you wish to contribute to this project, please write your code by hand.
+
+It's only a "Hello, World!" surely, we can still write those two words ourselves.
+
+Take a moment to remember what it felt like to write your very first line of code.
+
+No AI. Just you, your keyboard, and a little curiosity.
+
+It doesn't have to be perfect.
+
+**It just has to be yours.**
